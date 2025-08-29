@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #3478df;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: auto;
+    padding: auto;
+}
+
+.forgot-password-box {
+    background-color: #47bf25;
+    padding: 100px;
+    border: 1px solid #091f11;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .1), 0 8px 16px rgba(0, 0, 0, .1);
+}
+
+.forgot-password-box h2 {
+    margin-top: 0;
+}
+
+.forgot-password-box p {
+    font-size: 14px;
+    color: #6f2041;
+}
+
+#forgotPasswordForm {
+    margin-top: 20px;
+}
+
+#email {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 10px;
+    border: 1px solid #eeeeee;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+button[type="submit"] {
+    background-color: #50f6eb;
+    color: #544646;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+button[type="submit"]:hover {
+    background-color: #ce9225;
+}
+
+.links {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.links a {
+    text-decoration: none;
+    color: #260fa7;
+    font-size: 15px;
+    text-decoration: underline;
+}
+
+#result {
+    margin-top: 10px;
+    font-size: 20px;
+    color: #606770;
+}

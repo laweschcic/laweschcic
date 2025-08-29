@@ -1,0 +1,283 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(56, 74, 155);
+}
+
+header {
+    background-color: #443f3f;
+    color: #fff;
+    padding: 20px;
+    text-align: justify;
+    font-size: 25px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav li {
+    margin-right: 20px;
+    padding-top: 50px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    padding-right: 100px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+section {
+    background-color: #c42f2f;
+    padding: 100px;
+    margin-bottom: 200px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-size: 50px;
+    margin-bottom: 500px;
+}
+
+.picturi {
+    height: fit-content;
+    width: fit-content;
+    margin-left: 500px;
+    margin-right: 500px;
+}
+
+h1 {
+    font-size: 50px;
+    margin-bottom: 50px;
+}
+
+.learn-more {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.about-content {
+    display: none;
+    font-size: 100px;
+}
+
+.experience-timeline {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 50px;
+}
+
+.experience-item {
+    background-color: #f0f0f0;
+    padding: 50px 50px;
+    margin-bottom: 50px;
+    border-left: 5px solid #333;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: left;
+}
+
+.skill-item {
+    margin: 50px;
+    width: fit-content;
+    padding: 50px;
+}
+
+.skill-bar {
+    background-color: #f0f0f0;
+    height: 10px;
+    border-radius: 5px;
+}
+
+.skill-level {
+    background-color: #333;
+    height: 10px;
+    border-radius: 5px;
+}
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 600px;
+}
+
+#contact input,
+#contact textarea {
+    margin: 10px;
+    width: 500%;
+    padding: 100px;
+    border: none;
+    border-radius: 50px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.send-btn {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 50px;
+    font-size: 50px;
+    cursor: pointer;
+}
+
+.send-btn:hover {
+    background-color: #8f8080;
+}
+
+/* Animations */
+.animate {
+    animation: fadeIn 2s;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+html {
+    height: 100vh;
+    width: 100%;
+    background-color: #ae00ff;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.picturesa {
+    height: fit-content;
+    width: fit-content;
+    margin: fit-content;
+    border: 1px;
+    max-width: 200px;
+}
+
+.pictur {
+    height: fit-content;
+    width: fit-content;
+    margin: fit-content;
+    border: 1px;
+    max-width: 200px;
+}
+
+.contentbox {
+    background-color: #ae00ff;
+}
+
+.description {
+    transition: all 2s;
+    font-size: 200px 200px;
+    background-color: #ae00ff;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 100;
+}
+
+.navbar {
+    width: auto;
+    margin: auto;
+    padding: 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #333;
+}
+
+.logo {
+    width: 140px;
+    cursor: pointer;
+}
+
+.navbar ul li {
+    list-style: none;
+    display: inline-block;
+    margin: 0 15px;
+}
+
+a {
+    text-decoration: none;
+    transition: all 1s;
+}
+
+a:hover {
+    color: #ae00ff;
+    text-shadow: 2px 2px 10px rgba(0, 225, 255, 0.8);
+
+}
+
+.left-col {
+    margin-left: 6%;
+}
+
+.left-col h1 {
+    opacity: 0.8;
+    float: left;
+}
+
+#seclogo {
+    margin-top: 100px;
+    width: 500px;
+}
+
+.right-col {
+    float: right;
+    margin-right: 6%;
+    margin-top: 120px;
+    display: flex;
+    align-items: center;
+}
+
+.right-col p {
+    font-size: 18px;
+    color: #5f5f5f;
+    font-weight: 400;
+    margin-left: 15px;
+    margin-right: 10px;
+    transition: text-shadow 1s;
+}
+
+.right-col p:hover {
+    text-shadow: 4px 4px 10px black;
+}
+
+
+
+#icon {
+    width: 100px;
+    cursor: pointer;
+    transition: box-shadow 2s;
+    border-radius: 100%;
+}
+
+#icon:hover {
+    box-shadow: 5px 5px 10px rgb(0, 0, 92)
+}
+
+#productLogo {
+    margin-top: 100px;
+}

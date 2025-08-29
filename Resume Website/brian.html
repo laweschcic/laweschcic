@@ -1,0 +1,70 @@
+<html>
+
+<head>
+  <title>Brian Baclig</title>
+  <link rel="stylesheet" href="baclig.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="navbar">
+      <img src="pictures/logo.png" class="logo">
+      <ul>
+        <li><a href="#" onclick="Homecontent()">HOME</a></li>
+        <li><a href="#" onclick="AboutContent()">ABOUT</a></li>
+        <li><a href="https://open.spotify.com/artist/3z97WMRi731dCvKklIf2X6">CONNECT</a></li>
+        <li><a href="#" onclick="ProductsContent()">PRODUCTS</a></li>
+        <li><a href="#" onclick="ContactContent()">CONTACT</a></li>
+      </ul>
+    </div>
+    <div class="content">
+      <div class="left-col">
+        <div>
+          <h1 id="ChangeContent"><img src="pictures/section logo.png" id="seclogo"></h1>
+          <div>
+          </div>
+          <div class="right-col">
+            <p>Click to play</p>
+            <img src="pictures/play.png" id="icon">
+          </div>
+        </div>
+        <audio id="mySong">
+          <source src="music/NEFFEX - Grateful [Copyright Free] No.54.mp3" type="audio/mp3">
+        </audio>
+        <script>
+          var mySong = document.getElementById("mySong");
+          var icon = document.getElementById("icon");
+
+          icon.onclick = function () {
+            if (mySong.paused) {
+              mySong.play();
+              icon.src = "pictures/pause.png";
+            } else {
+              mySong.pause();
+              icon.src = "pictures/play.png";
+            }
+          }
+
+          function Homecontent() {
+            document.getElementById('ChangeContent').innerHTML = '<img src="pictures/section logo.png" id="seclogo">';
+          }
+
+          function AboutContent() {
+            document.getElementById('ChangeContent').innerHTML = "<div class='description'>NEFFEX produces high-energy and copyright-free music with a blend of electronic beats, rap vocals, and rock elements.<br> Their tracks often feature catchy hooks, motivational lyrics, and an overall dynamic sound that resonates well with content creators looking for impactful background music.<br>Keep in mind that the duo may evolve their style over time, so it's always a good idea to check their latest releases for the most up-to-date understanding of their musical direction.<div>";
+          }
+
+          function ProductsContent() {
+            document.getElementById('ChangeContent').innerHTML = "<img src='pictures/product1.png' width='300' id='productLogo'><img src='pictures/product2.png' width='300' id='productLogo'><img src='pictures/product3.png' width='300' id='productLogo'>";
+          }
+
+          function Homecontent() {
+            document.getElementById('ChangeContent').innerHTML = '<img src="pictures/section logo.png" id="seclogo">';
+          }
+
+          function ContactContent() {
+            document.getElementById('ChangeContent').innerHTML = "<div class='description'>Contact number: <br> <br> <a href='#'>09526374071 <br></a></div> <br> Address: <br> <br> <a href='#'>louisebrian.baclig@hcdc.edu.ph</a></div>";
+          }
+        </script>
+</body>
+
+</html>

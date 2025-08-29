@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #b75050;
+    text-align: center;
+}
+
+.login-container {
+    width: 300px;
+    margin: 50px auto;
+    background-color: #4d2828;
+    padding: 50px 50px;
+    border: 1px solid #561919;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 2s;
+}
+
+.pictures {
+    width: 300px;
+    margin: 50px auto;
+    border: 1px;
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.login-container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(0, 225, 255);
+}
+
+.login-container input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(222, 210, 210, 0.1);
+}
+
+.login-container button[type="submit"] {
+    background-color: #23be4c;
+    color: #fff200;
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 106%;
+}
+
+.login-container button[type="submit"]:hover {
+    background-color: #b4d1a4;
+}
+
+.login-container p {
+    text-align: center;
+    margin-top: 20px;
+    color: rgb(76, 201, 78);
+}
+
+.login-container a {
+    text-decoration: underline;
+    color: #0088ff;
+}
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper input[type="password"],
+.password-wrapper input[type="text"] {
+    width: 300px;
+}
+
+.toggle-password {
+    position: absolute;
+    padding-bottom: 70px;
+    margin-left: 140px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #888;
+    user-select: none;
+}
